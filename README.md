@@ -28,3 +28,8 @@ Or build from source:
 ```bash
 maturin build --release --locked
 ```
+
+## Documentation
+
+- [Documentation Index](docs/README.md)
+- [Error Catalog](errors/README.md)
